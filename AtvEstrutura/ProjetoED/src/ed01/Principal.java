@@ -25,7 +25,7 @@ public class Principal {
         if (nome != null) {
             System.out.println("\nNome encontrado na lista!");
         } else {
-            System.out.println("\nNome NÃO encontrado na lista!");
+            System.out.println("\nNome não encontrado na lista!");
         }
     }
 }
